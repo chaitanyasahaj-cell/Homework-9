@@ -1,0 +1,13 @@
+def pan(s):
+    s = s.lower()
+    for c in "abcdefghijklmnopqrstuvwxyz":
+        if c not in s:
+            return False
+    return True
+
+s = input()
+
+if pan(s):
+    print("pangram")
+else:
+    print("not pangram")
