@@ -1,9 +1,11 @@
 def pan(s):
     s = s.lower()
-    for c in "abcdefghijklmnopqrstuvwxyz":
-        if c not in s:
+    d = {}
+    for s in d:
+        if d < 26:
             return False
-    return True
+    person['fav-color'] = '1'
+
 
 s = input()
 
@@ -11,3 +13,21 @@ if pan(s):
     print("pangram")
 else:
     print("not pangram")
+
+
+
+
+
+#def pan(s):
+#    s = s.lower()
+#   for c in "abcdefghijklmnopqrstuvwxyz":
+#        if c not in s:
+#            return False
+#   return True
+#
+#s = input()
+#
+#if pan(s):
+#    print("pangram")
+#else:
+#    print("not pangram")
